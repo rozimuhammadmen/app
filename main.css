@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(-45deg, #1f3465, #a71a1a, #0648ba, #2c6741);
+  background-size: 400% 400%;
+  animation: bg 10s ease infinite;
+  color: white;
+}
+@keyframes bg {
+  0% {
+    background-position: 0%;
+  }
+  50% {
+    background-position: 100%;
+  }
+  100% {
+    background-position: 0%;
+  }
+}
+
+.input_plan {
+  background-color: aqua;
+  height: 470px;
+  width: 370px;
+  border-radius: 60px;
+  display: grid;
+  text-align: center;
+  margin-top: 90px;
+  margin-left: 560px;
+}
+input {
+  height: 50px;
+  border-radius: 10px;
+  width: 330px;
+  border: none;
+  font-size: 20px;
+  text-align: center;
+  color: gray;
+}
+.btn {
+  height: 50px;
+  width: 330px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+
+button:hover {
+  background-color: chartreuse;
+}
+.input_plant {
+  background-color: #0ea5e9;
+  background: linear-gradient(-45deg, #283b69, #005bed, #7193a2, #77b48e);
+  background-size: 400% 400%;
+  animation: bg 10s ease infinite;
+  height: 670px;
+  width: 450px;
+  border-radius: 60px;
+  display: grid;
+  text-align: center;
+  margin-top: 30px;
+  margin-left: 560px;
+}
